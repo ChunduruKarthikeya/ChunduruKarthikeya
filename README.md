@@ -65,20 +65,6 @@ projects:
       - Automated serverless neon postgres migrations and CI/CD on Vercel.
 ```
 
-### `$ systemctl status github-stats`
-<p align="center">
-  <a href="https://github.com/ChunduruKarthikeya">
-    <img src="https://github-readme-stats.vercel.app/api?username=ChunduruKarthikeya&show_icons=true&theme=tokyonight&count_private=true" alt="Karthikeya's Stats" />
-  </a>
-  <a href="https://github.com/ChunduruKarthikeya">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChunduruKarthikeya&layout=compact&theme=tokyonight" alt="Karthikeya's Top Languages" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/ChunduruKarthikeya">
-    <img src="https://github-readme-streak-stats.demolab.com/?user=ChunduruKarthikeya&theme=tokyonight" alt="Karthikeya's Streak" />
-  </a>
-</p>
 
 ### `$ ping -c 3 socials`
 ```text
