@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/chunduru-karthikeya-36144b302">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:karthikeyachunduru@outlook.com">Email</a> &nbsp;·&nbsp;
+  <a href="mailto:karthikeyachunduru@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/ChunduruKarthikeya">GitHub</a>
 </p>
 
