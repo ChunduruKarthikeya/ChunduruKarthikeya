@@ -1,46 +1,63 @@
-<div align="center">
+<h1 align="center">Chunduru Karthikeya</h1>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="Chunduru Karthikeya" src="assets/header-light.svg" width="880"></picture>
+<p align="center">
+  Full Stack Developer · GITAM CS Undergrad, Class of 2027 · Hyderabad, India
+</p>
 
-<a href="https://linkedin.com/in/chunduru-karthikeya-36144b302">LinkedIn</a> ·
-<a href="mailto:karthikeyachunduru@outlook.com">Email</a> ·
-<a href="https://github.com/ChunduruKarthikeya">GitHub</a>
+<p align="center">
+  <a href="https://linkedin.com/in/chunduru-karthikeya-36144b302">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:karthikeyachunduru@outlook.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ChunduruKarthikeya">GitHub</a>
+</p>
 
-</div>
+---
 
 ## Experience
 
-<div align="center">
+**Full Stack Developer Intern** — iGLOBUS Corporate Consulting Pvt. Ltd.
+<br>
+<sub>May 2026 – Jul 2026</sub>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img alt="Experience" src="assets/experience-light.svg" width="880"></picture>
+- Developed CRM and Consent platforms using React, Vite, Node and REST APIs
+- Built React/Python automation scanner modules to parse data seamlessly
+- Resolved 20+ frontend issues through Agile reviews
 
-</div>
+---
 
 ## Projects
 
-<table align="center">
-<tr>
-<td>
+### [STOCX](https://stocx-labs.vercel.app)
+<sub>AI-powered stock analytics platform</sub>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stocx-dark.svg"><img alt="STOCX" src="assets/stocx-light.svg" width="430"></picture>
+- Live interactive charts via Finnhub and TradingView
+- Optimized queries with Drizzle ORM and Neon PostgreSQL
+- Scalable job worker queues via Inngest on GCP / Vercel
 
-<a href="https://stocx-labs.vercel.app">stocx-labs.vercel.app ↗</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/fafafa"><img src="https://cdn.simpleicons.org/nextdotjs/09090b" height="24" alt="Next.js" title="Next.js"></picture>&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/typescript/fafafa"><img src="https://cdn.simpleicons.org/typescript/09090b" height="24" alt="TypeScript" title="TypeScript"></picture>&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/fastapi/fafafa"><img src="https://cdn.simpleicons.org/fastapi/09090b" height="24" alt="FastAPI" title="FastAPI"></picture>&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/drizzle/fafafa"><img src="https://cdn.simpleicons.org/drizzle/09090b" height="24" alt="Drizzle" title="Drizzle"></picture>&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/neon/fafafa"><img src="https://cdn.simpleicons.org/neon/09090b" height="24" alt="Neon" title="Neon"></picture>&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/googlecloud/fafafa"><img src="https://cdn.simpleicons.org/googlecloud/09090b" height="24" alt="Google Cloud" title="Google Cloud"></picture>
 
-</td>
-<td>
+### [PRAJASEVA](https://prajaseva-edu-project.vercel.app)
+<sub>Faculty search engine</sub>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prajaseva-dark.svg"><img alt="PRAJASEVA" src="assets/prajaseva-light.svg" width="430"></picture>
+- Fast fuzzy directory search built with Fuse.js
+- Secure session validation and auth tables via Better Auth
+- Automated serverless Neon migrations and CI/CD on Vercel
 
-<a href="https://prajaseva-edu-project.vercel.app">prajaseva-edu-project.vercel.app ↗</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/fafafa"><img src="https://cdn.simpleicons.org/nextdotjs/09090b" height="24" alt="Next.js" title="Next.js"></picture>&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/neon/fafafa"><img src="https://cdn.simpleicons.org/neon/09090b" height="24" alt="Neon" title="Neon"></picture>&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/fafafa"><img src="https://cdn.simpleicons.org/vercel/09090b" height="24" alt="Vercel" title="Vercel"></picture>
 
-</td>
-</tr>
-</table>
+---
 
 ## Stack
 
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Tech stack" src="assets/stack-light.svg" width="880"></picture>
-
-</div>
+| | |
+|:--|:--|
+| **Frontend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/fafafa"><img src="https://cdn.simpleicons.org/nextdotjs/09090b" height="24" alt="Next.js" title="Next.js"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/fafafa"><img src="https://cdn.simpleicons.org/react/09090b" height="24" alt="React" title="React"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vite/fafafa"><img src="https://cdn.simpleicons.org/vite/09090b" height="24" alt="Vite" title="Vite"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/typescript/fafafa"><img src="https://cdn.simpleicons.org/typescript/09090b" height="24" alt="TypeScript" title="TypeScript"></picture> |
+| **Backend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/fastapi/fafafa"><img src="https://cdn.simpleicons.org/fastapi/09090b" height="24" alt="FastAPI" title="FastAPI"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/fafafa"><img src="https://cdn.simpleicons.org/nodedotjs/09090b" height="24" alt="Node.js" title="Node.js"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/fafafa"><img src="https://cdn.simpleicons.org/python/09090b" height="24" alt="Python" title="Python"></picture> |
+| **Database** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/fafafa"><img src="https://cdn.simpleicons.org/postgresql/09090b" height="24" alt="PostgreSQL" title="PostgreSQL"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/supabase/fafafa"><img src="https://cdn.simpleicons.org/supabase/09090b" height="24" alt="Supabase" title="Supabase"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/neon/fafafa"><img src="https://cdn.simpleicons.org/neon/09090b" height="24" alt="Neon" title="Neon"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/drizzle/fafafa"><img src="https://cdn.simpleicons.org/drizzle/09090b" height="24" alt="Drizzle" title="Drizzle"></picture> |
+| **DevOps** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/fafafa"><img src="https://cdn.simpleicons.org/docker/09090b" height="24" alt="Docker" title="Docker"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/googlecloud/fafafa"><img src="https://cdn.simpleicons.org/googlecloud/09090b" height="24" alt="Google Cloud" title="Google Cloud"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/fafafa"><img src="https://cdn.simpleicons.org/git/09090b" height="24" alt="Git" title="Git"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/githubactions/fafafa"><img src="https://cdn.simpleicons.org/githubactions/09090b" height="24" alt="GitHub Actions" title="GitHub Actions"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/fafafa"><img src="https://cdn.simpleicons.org/vercel/09090b" height="24" alt="Vercel" title="Vercel"></picture> |
